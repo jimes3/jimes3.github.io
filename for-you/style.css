@@ -36,14 +36,27 @@
 }
 .memory-heading {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 10px;
-  padding-bottom: 15px;
+  padding-bottom: 23px;
+  border-bottom: 1px dashed #dbc7bc;
+  margin-bottom: 24px;
 }
 .memory-heading h1 {
-  font-size: clamp(23px, 6vw, 32px);
+  font-size: clamp(24px, 6vw, 34px);
   line-height: 1.45;
+}
+.memory-dedication {
+  margin-bottom: 7px;
+  color: #915e55;
+  font-size: 14px;
+}
+.memory-opening {
+  margin-top: 11px;
+  color: #675f53;
+  font-size: 16px;
+  line-height: 1.75;
 }
 .memory-heading > span {
   color: #a76d64;
@@ -87,7 +100,7 @@
   font: 700 17px/1.4 Georgia, serif;
   font-variant-numeric: tabular-nums;
 }
-.memory-timeline h3 {
+.memory-timeline h2 {
   margin: 4px 0 2px;
   font-family: inherit;
   font-weight: 600;
@@ -98,4 +111,48 @@
   color: #675f53;
   font-size: 16px;
   line-height: 1.65;
+}
+.memory-timeline .memory-keepsake {
+  padding-top: 13px;
+  padding-right: 12px;
+  margin-bottom: 18px;
+  border-radius: 0 9px 9px 0;
+  background: #eef0e5;
+}
+.memory-timeline .memory-keepsake::before { top: 20px; }
+.memory-timeline li.memory-meeting:last-child {
+  background: #f6e9e2;
+  padding-bottom: 14px;
+  margin-bottom: 0;
+}
+.memory-album {
+  margin: 14px 0 0;
+  padding: 7px;
+  background: #fffcf5;
+  box-shadow: 0 3px 9px #5d493012;
+}
+.memory-photo-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 410px;
+  object-fit: contain;
+  background: #f1ece2;
+}
+.memory-photo-scroll {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.memory-photo-scroll img { flex: 0 0 92%; width: 92%; scroll-snap-align: start; }
+.memory-album figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 10px;
+  padding: 7px 2px 2px;
+  color: #725c50;
+  font-size: 13px;
 }
