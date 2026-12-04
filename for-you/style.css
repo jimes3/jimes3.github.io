@@ -18,7 +18,15 @@
 .hero-art{isolation:isolate}.hero-art:before{content:"";position:absolute;inset:14% 6% 9%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse,#ead2ac33,transparent 70%);animation:hero-warmth 8s ease-in-out infinite;pointer-events:none}.art-spark{animation:art-twinkle 5s ease-in-out infinite}.spark-two{animation-delay:-2s}.letter-paper{position:relative;overflow:hidden}.letter-shimmer:after{content:"";position:absolute;inset:-50%;background:linear-gradient(110deg,transparent 38%,#f0d4a233 48%,#fffaf588 50%,#f0d4a233 52%,transparent 62%);transform:translateX(-70%);animation:letter-light 1.8s ease-out both;pointer-events:none}.wish-changing{animation:wish-page-turn .65s cubic-bezier(.2,.65,.25,1) both}.wish-tabs button{transition:background .25s,border-color .25s,box-shadow .25s}.wish-tabs button.active{box-shadow:0 0 0 3px #c6cfb71a,0 3px 9px #a9b2931a}.climb-chalk{animation:chalk-shine 4s ease-in-out infinite}.plant-button{position:relative;isolation:isolate}.plant-button:before{content:"";position:absolute;left:50%;top:40px;width:170px;height:150px;border-radius:50%;background:radial-gradient(ellipse,#eed59c66,transparent 70%);transform:translateX(-50%);opacity:0;z-index:-1;pointer-events:none}.garden-glow:before{animation:bloom-glow 2.4s ease-out both}.flower-sparks{position:absolute;inset:0;pointer-events:none}.flower-spark{position:absolute;left:50%;top:95px;line-height:1;font-size:21px;color:#c6a573;opacity:0;pointer-events:none}.garden-glow .flower-spark{animation:bloom-spark 1.8s var(--bloom-delay) ease-out both}@keyframes hero-warmth{50%{opacity:.45;transform:scale(1.06)}}@keyframes art-twinkle{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.12) rotate(12deg)}}@keyframes letter-light{to{transform:translateX(70%)}}@keyframes wish-page-turn{from{opacity:.35;transform:perspective(800px) rotateY(-9deg) rotate(-1deg) translateY(9px)}to{opacity:1;transform:perspective(800px) rotateY(0) rotate(-1deg) translateY(0)}}@keyframes chalk-shine{50%{opacity:.3}}@keyframes bloom-glow{0%{opacity:0;transform:translateX(-50%) scale(.5)}40%{opacity:.85}100%{opacity:0;transform:translateX(-50%) scale(1.3)}}@keyframes bloom-spark{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}25%{opacity:.9}100%{opacity:0;transform:translate(calc(-50% + var(--bloom-x)),calc(-50% + var(--bloom-y))) scale(1.15)}}
 
 
-/* A single paper card for the shared timeline. */
+.memories-page {
+  width: min(100% - 32px, 540px);
+  margin: 10px auto 56px;
+}
+.memories-mark {
+  margin: 0 auto 18px;
+  color: #a76d64;
+  font: 56px/1 Georgia, serif;
+}
 .memory-card {
   padding: clamp(18px, 5vw, 34px);
   border: 1px solid #e6d9c9;
@@ -33,7 +41,7 @@
   gap: 10px;
   padding-bottom: 15px;
 }
-.memory-heading h2 {
+.memory-heading h1 {
   font-size: clamp(23px, 6vw, 32px);
   line-height: 1.45;
 }

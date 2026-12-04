@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="robots" content="noindex, nofollow">
+  <title>我们的小小第一次 · 等一句小暗号</title>
+  <link rel="stylesheet" href="../for-you/style.css">
+  <link rel="stylesheet" href="../for-you/gate.css">
+  <script src="../for-you/gate.js" defer></script>
+</head>
+<body>
+  <header class="gate-header"><a href="/">← 回到博客</a></header>
+  <main class="gate-main">
+    <div class="memories-mark" aria-hidden="true">♡</div>
+    <h1>我们的小小第一次</h1>
+    <p class="gate-intro">想再看看那些第一次吗？<br>输入小暗号，就能翻开这张回忆卡片。</p>
+    <form id="gate-form" class="gate-form" data-silent>
+      <label for="passphrase">小暗号</label>
+      <div class="password-field">
+        <input id="passphrase" name="passphrase" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="把小暗号写在这里" required maxlength="256" aria-describedby="gate-status">
+        <button id="toggle-password" type="button" aria-label="显示暗号" aria-pressed="false">显示</button>
+      </div>
+      <p id="gate-status" class="gate-status" role="status" aria-live="polite"></p>
+      <button id="unlock" class="primary" type="submit">翻开回忆 <span aria-hidden="true">↗</span></button>
+    </form>
+    <noscript><p class="gate-status">请开启 JavaScript 后输入暗号。</p></noscript>
+  </main>
+<script async>window.onload=function(){var a=document.createElement('script'),b=document.getElementsByTagName('script')[0];a.type='text/javascript',a.async=!0,a.src='/sw-register.js?v='+Date.now(),b.parentNode.insertBefore(a,b)};</script></body></html>

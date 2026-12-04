@@ -47,7 +47,7 @@ form.addEventListener('submit', async event => {
     }
     // Resume during the unlock gesture; keep silent until the password succeeds.
     const Audio = window.AudioContext || window.webkitAudioContext;
-    if (Audio) {
+    if (Audio && !form.hasAttribute('data-silent')) {
       try {
         preparedAudio = new Audio();
         preparedAudio.resume().catch(() => {});
@@ -68,12 +68,14 @@ form.addEventListener('submit', async event => {
     document.body.innerHTML = page.body.innerHTML;
     document.body.classList.add('unlocking');
     window.scrollTo(0, 0);
-    const script = document.createElement('script');
-    script.textContent = content.script;
-    window.sunnyLetterAudio = preparedAudio;
-    document.body.append(script);
+    if (content.script) {
+      const script = document.createElement('script');
+      script.textContent = content.script;
+      window.sunnyLetterAudio = preparedAudio;
+      document.body.append(script);
+    }
     opened = true;
-    const heading = document.getElementById('hero-title');
+    const heading = document.querySelector('main h1');
     heading.setAttribute('tabindex', '-1');
     heading.focus({ preventScroll: true });
   } catch (_) {
